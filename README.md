@@ -3,6 +3,12 @@
 容器化监控服务，定时抓取 [PortWatch VI](https://portwatch-vi.xyz/#top) 的 Lab 评分数据，
 按进度评分展示排名前 5 的社区移植 / 重编译项目，附带仓库地址、里程碑、帧率、测试者与报告数。
 
+## 在线备用站（GitHub Pages 托管）
+
+🔗 **备用站地址**：https://bailu12300.github.io/portwatch-monitor/backup/
+
+> 由 GitHub Actions 每 3 小时采集一次快照，无需自建服务器即可访问；国内访问若打不开通常是 `github.io` 网络原因，挂代理即可。
+
 仓库提供**两套形态**：
 
 - **主站**：Flask 容器常驻，后端定时回源，前端实时轮询。
@@ -78,7 +84,7 @@ docker compose up -d --build
 
 1. 仓库 **Settings → Pages**；
 2. **Source** 选 `Deploy from a branch`，分支 `main`，目录选根目录 `/ (root)`；
-3. 保存后备用页地址为：`https://<用户名>.github.io/<仓库名>/backup/`。
+3. 保存后备用页地址为：`https://bailu12300.github.io/portwatch-monitor/backup/`。
 
 > 备用页在 `backup/` 子目录，数据文件在 `data/`，页面用相对路径读取，子目录部署即可正常工作。
 
