@@ -1,0 +1,9 @@
+services:
+  portwatch-monitor:
+    build: .
+    container_name: portwatch-monitor
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8445:8445"
+    environment:
+      PORT: "8445"

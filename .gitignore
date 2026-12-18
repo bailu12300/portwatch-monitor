@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+
+# 本机 / 内网服务器运维脚本（依赖内网 ssh_helper，不入公开仓）
+deploy.py
+build_up.py
+probe_container.py
+verify_remote.py

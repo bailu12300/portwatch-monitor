@@ -1,0 +1,32 @@
+name: backup-collect
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'   # 每 3 小时（UTC）
+  workflow_dispatch:         # 支持手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Collect Top5 + GitHub repo info
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/collect.py
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/top5.json
+          git diff --staged --quiet || git commit -m "chore(backup): refresh top5.json [skip ci]"
+          git push
