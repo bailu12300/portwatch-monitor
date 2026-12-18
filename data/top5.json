@@ -6,7 +6,7 @@
     "testers": 2849,
     "reports": 4516
   },
-  "fetched_at": "2026-12-18T08:25:15.289312+00:00",
+  "fetched_at": "2026-12-18T08:27:38.243029+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -50,7 +50,7 @@
         }
       ],
       "gh": {
-        "stars": 13535,
+        "stars": 13537,
         "forks": 1592,
         "open_issues": 2850,
         "pushed_at": "2026-12-17T02:01:30Z",
@@ -239,7 +239,7 @@
         }
       ],
       "gh": {
-        "stars": 637,
+        "stars": 639,
         "forks": 41,
         "open_issues": 154,
         "pushed_at": "2026-12-18T08:20:28Z",
