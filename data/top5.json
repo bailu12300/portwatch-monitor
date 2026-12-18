@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-18T15:22:05.636Z",
+  "updated": "2026-12-18T21:22:05.590Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 2883,
-    "reports": 4573
+    "testers": 2937,
+    "reports": 4678
   },
-  "fetched_at": "2026-12-18T15:36:26.841113+00:00",
+  "fetched_at": "2026-12-18T21:37:27.049480+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 94.3,
+      "score": 98.3,
       "playable": true,
       "reached": "playable",
-      "testers": 19,
-      "reports": 19,
-      "fps": "27.9 ~ 34.2",
+      "testers": 58,
+      "reports": 63,
+      "fps": "31.1 ~ 36.2",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -58,9 +58,9 @@
       "score": 93.1,
       "playable": true,
       "reached": "playable",
-      "testers": 706,
-      "reports": 710,
-      "fps": "28.6 ~ 29.9",
+      "testers": 722,
+      "reports": 731,
+      "fps": "28.5 ~ 29.9",
       "rt": "on",
       "repo": "skuza-oss/vodka",
       "repo_url": "https://github.com/skuza-oss/vodka",
@@ -92,9 +92,9 @@
         }
       ],
       "gh": {
-        "stars": 13811,
-        "forks": 1616,
-        "open_issues": 2920,
+        "stars": 14015,
+        "forks": 1651,
+        "open_issues": 2983,
         "pushed_at": "2026-12-17T02:01:30Z",
         "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
         "fork": false
@@ -104,12 +104,12 @@
       "id": "vodka-rdna",
       "name": "vodka-rdna",
       "status": "testing",
-      "score": 92.4,
+      "score": 92.3,
       "playable": true,
       "reached": "playable",
-      "testers": 97,
-      "reports": 100,
-      "fps": "29.9 ~ 32.6",
+      "testers": 102,
+      "reports": 106,
+      "fps": "30.8 ~ 33.6",
       "rt": "on",
       "repo": "VGLALALA/vodka-rdna",
       "repo_url": "https://github.com/VGLALALA/vodka-rdna",
@@ -141,10 +141,10 @@
         }
       ],
       "gh": {
-        "stars": 571,
-        "forks": 64,
-        "open_issues": 229,
-        "pushed_at": "2026-12-18T15:29:15Z",
+        "stars": 578,
+        "forks": 65,
+        "open_issues": 205,
+        "pushed_at": "2026-12-18T20:18:44Z",
         "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
         "fork": false
       }
@@ -153,12 +153,12 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 92.2,
+      "score": 91.3,
       "playable": true,
       "reached": "playable",
-      "testers": 140,
-      "reports": 142,
-      "fps": "27.1 ~ 30.0",
+      "testers": 142,
+      "reports": 145,
+      "fps": "26.9 ~ 29.7",
       "rt": "on",
       "repo": null,
       "repo_url": null,
@@ -192,18 +192,18 @@
       "gh": null
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
+      "id": "larp-amd",
+      "name": "larp-amd",
       "status": "testing",
-      "score": 90.1,
+      "score": 89.7,
       "playable": true,
       "reached": "playable",
-      "testers": 41,
-      "reports": 42,
-      "fps": "25.6 ~ 29.7",
+      "testers": 412,
+      "reports": 412,
+      "fps": "25.8 ~ 27.9",
       "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "repo": null,
+      "repo_url": null,
       "milestones": [
         {
           "key": "loads",
@@ -231,14 +231,7 @@
           "done": true
         }
       ],
-      "gh": {
-        "stars": 745,
-        "forks": 45,
-        "open_issues": 181,
-        "pushed_at": "2026-12-18T10:43:42Z",
-        "description": null,
-        "fork": false
-      }
+      "gh": null
     }
   ],
   "error": null
