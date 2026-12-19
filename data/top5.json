@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-18T21:22:05.590Z",
+  "updated": "2026-12-19T03:52:27.483Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 2937,
-    "reports": 4678
+    "testers": 2980,
+    "reports": 4767
   },
-  "fetched_at": "2026-12-18T21:37:27.049480+00:00",
+  "fetched_at": "2026-12-19T03:56:57.349588+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 98.3,
+      "score": 98,
       "playable": true,
       "reached": "playable",
-      "testers": 58,
-      "reports": 63,
-      "fps": "31.1 ~ 36.2",
+      "testers": 82,
+      "reports": 88,
+      "fps": "31.7 ~ 35.5",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -58,9 +58,9 @@
       "score": 93.1,
       "playable": true,
       "reached": "playable",
-      "testers": 722,
-      "reports": 731,
-      "fps": "28.5 ~ 29.9",
+      "testers": 739,
+      "reports": 748,
+      "fps": "28.6 ~ 29.8",
       "rt": "on",
       "repo": "skuza-oss/vodka",
       "repo_url": "https://github.com/skuza-oss/vodka",
@@ -92,9 +92,9 @@
         }
       ],
       "gh": {
-        "stars": 14015,
-        "forks": 1651,
-        "open_issues": 2983,
+        "stars": 14152,
+        "forks": 1675,
+        "open_issues": 3015,
         "pushed_at": "2026-12-17T02:01:30Z",
         "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
         "fork": false
@@ -104,12 +104,12 @@
       "id": "vodka-rdna",
       "name": "vodka-rdna",
       "status": "testing",
-      "score": 92.3,
+      "score": 92.2,
       "playable": true,
       "reached": "playable",
-      "testers": 102,
-      "reports": 106,
-      "fps": "30.8 ~ 33.6",
+      "testers": 108,
+      "reports": 112,
+      "fps": "30.0 ~ 33.1",
       "rt": "on",
       "repo": "VGLALALA/vodka-rdna",
       "repo_url": "https://github.com/VGLALALA/vodka-rdna",
@@ -141,10 +141,10 @@
         }
       ],
       "gh": {
-        "stars": 578,
+        "stars": 588,
         "forks": 65,
-        "open_issues": 205,
-        "pushed_at": "2026-12-18T20:18:44Z",
+        "open_issues": 206,
+        "pushed_at": "2026-12-19T03:03:52Z",
         "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
         "fork": false
       }
@@ -153,12 +153,12 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 91.3,
+      "score": 91.6,
       "playable": true,
       "reached": "playable",
-      "testers": 142,
-      "reports": 145,
-      "fps": "26.9 ~ 29.7",
+      "testers": 145,
+      "reports": 148,
+      "fps": "27.1 ~ 29.5",
       "rt": "on",
       "repo": null,
       "repo_url": null,
@@ -192,18 +192,18 @@
       "gh": null
     },
     {
-      "id": "larp-amd",
-      "name": "larp-amd",
+      "id": "larp-more-better",
+      "name": "larp-more-better",
       "status": "testing",
-      "score": 89.7,
+      "score": 91.3,
       "playable": true,
       "reached": "playable",
-      "testers": 412,
-      "reports": 412,
-      "fps": "25.8 ~ 27.9",
+      "testers": 57,
+      "reports": 59,
+      "fps": "26.3 ~ 29.9",
       "rt": "on",
-      "repo": null,
-      "repo_url": null,
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
       "milestones": [
         {
           "key": "loads",
@@ -231,7 +231,14 @@
           "done": true
         }
       ],
-      "gh": null
+      "gh": {
+        "stars": 827,
+        "forks": 53,
+        "open_issues": 204,
+        "pushed_at": "2026-12-18T10:43:42Z",
+        "description": null,
+        "fork": false
+      }
     }
   ],
   "error": null
