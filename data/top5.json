@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T21:07:21.795Z",
+  "updated": "2026-12-21T03:52:12.513Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3193,
-    "reports": 5166
+    "testers": 3210,
+    "reports": 5197
   },
-  "fetched_at": "2026-12-20T21:07:41.314026+00:00",
+  "fetched_at": "2026-12-21T04:03:33.820305+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,9 +16,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 158,
-      "reports": 171,
-      "fps": "34.4 ~ 36.6",
+      "testers": 164,
+      "reports": 178,
+      "fps": "34.3 ~ 36.6",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -55,12 +55,12 @@
       "id": "vodka",
       "name": "vodka",
       "status": "testing",
-      "score": 93.7,
+      "score": 94.1,
       "playable": true,
       "reached": "playable",
-      "testers": 844,
-      "reports": 865,
-      "fps": "29.0 ~ 30.3",
+      "testers": 849,
+      "reports": 872,
+      "fps": "29.5 ~ 31.0",
       "rt": "on",
       "repo": "skuza-oss/vodka",
       "repo_url": "https://github.com/skuza-oss/vodka",
@@ -92,11 +92,60 @@
         }
       ],
       "gh": {
-        "stars": 15894,
-        "forks": 1897,
-        "open_issues": 3235,
-        "pushed_at": "2026-12-19T05:31:05Z",
+        "stars": 16244,
+        "forks": 1926,
+        "open_issues": 3279,
+        "pushed_at": "2026-12-21T00:56:58Z",
         "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "fork": false
+      }
+    },
+    {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 93.7,
+      "playable": true,
+      "reached": "playable",
+      "testers": 86,
+      "reports": 91,
+      "fps": "27.7 ~ 30.8",
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 1047,
+        "forks": 69,
+        "open_issues": 274,
+        "pushed_at": "2026-12-20T22:05:38Z",
+        "description": null,
         "fork": false
       }
     },
@@ -104,12 +153,12 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 93.2,
+      "score": 93.3,
       "playable": true,
       "reached": "playable",
-      "testers": 158,
-      "reports": 162,
-      "fps": "28.4 ~ 31.5",
+      "testers": 159,
+      "reports": 164,
+      "fps": "28.7 ~ 31.9",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -146,12 +195,12 @@
       "id": "vodka-rdna",
       "name": "vodka-rdna",
       "status": "testing",
-      "score": 92.7,
+      "score": 93,
       "playable": true,
       "reached": "playable",
-      "testers": 119,
-      "reports": 125,
-      "fps": "30.4 ~ 33.6",
+      "testers": 120,
+      "reports": 126,
+      "fps": "30.5 ~ 34.0",
       "rt": "on",
       "repo": "VGLALALA/vodka-rdna",
       "repo_url": "https://github.com/VGLALALA/vodka-rdna",
@@ -183,60 +232,11 @@
         }
       ],
       "gh": {
-        "stars": 662,
+        "stars": 670,
         "forks": 70,
-        "open_issues": 273,
-        "pushed_at": "2026-12-20T08:04:49Z",
+        "open_issues": 290,
+        "pushed_at": "2026-12-21T03:52:13Z",
         "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
-        "fork": false
-      }
-    },
-    {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
-      "status": "testing",
-      "score": 92.6,
-      "playable": true,
-      "reached": "playable",
-      "testers": 85,
-      "reports": 89,
-      "fps": "27.6 ~ 30.5",
-      "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 1003,
-        "forks": 66,
-        "open_issues": 256,
-        "pushed_at": "2026-12-20T07:37:02Z",
-        "description": null,
         "fork": false
       }
     }
