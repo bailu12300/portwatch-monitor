@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T20:37:18.443Z",
+  "updated": "2026-12-23T00:52:31.961Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3361,
-    "reports": 5479
+    "testers": 3383,
+    "reports": 5520
   },
-  "fetched_at": "2026-12-22T20:41:11.301242+00:00",
+  "fetched_at": "2026-12-23T01:03:17.375206+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,8 +16,8 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 193,
-      "reports": 218,
+      "testers": 196,
+      "reports": 222,
       "fps": "34.9 ~ 37.2",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
@@ -55,12 +55,12 @@
       "id": "larp-more-better",
       "name": "larp-more-better",
       "status": "testing",
-      "score": 95.8,
+      "score": 94.9,
       "playable": true,
       "reached": "playable",
-      "testers": 123,
-      "reports": 140,
-      "fps": "27.9 ~ 30.4",
+      "testers": 129,
+      "reports": 147,
+      "fps": "27.5 ~ 29.8",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -92,9 +92,9 @@
         }
       ],
       "gh": {
-        "stars": 1629,
-        "forks": 123,
-        "open_issues": 479,
+        "stars": 1679,
+        "forks": 134,
+        "open_issues": 513,
         "pushed_at": "2026-12-21T08:28:31Z",
         "description": null,
         "fork": false
@@ -104,12 +104,12 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 94.4,
+      "score": 94.1,
       "playable": true,
       "reached": "playable",
-      "testers": 156,
-      "reports": 169,
-      "fps": "28.7 ~ 31.8",
+      "testers": 158,
+      "reports": 171,
+      "fps": "28.5 ~ 31.8",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -146,15 +146,15 @@
       "id": "vodka",
       "name": "vodka",
       "status": "testing",
-      "score": 94.1,
+      "score": 94,
       "playable": true,
       "reached": "playable",
-      "testers": 906,
-      "reports": 948,
-      "fps": "29.5 ~ 30.7",
+      "testers": 917,
+      "reports": 961,
+      "fps": "29.3 ~ 30.6",
       "rt": "on",
-      "repo": "skuza-oss/vodka",
-      "repo_url": "https://github.com/skuza-oss/vodka",
+      "repo": null,
+      "repo_url": null,
       "milestones": [
         {
           "key": "loads",
@@ -182,9 +182,7 @@
           "done": true
         }
       ],
-      "gh": {
-        "error": "HTTP 451"
-      }
+      "gh": null
     },
     {
       "id": "vodka-rdna",
@@ -193,12 +191,12 @@
       "score": 92.4,
       "playable": true,
       "reached": "playable",
-      "testers": 116,
-      "reports": 132,
+      "testers": 117,
+      "reports": 133,
       "fps": "30.7 ~ 33.6",
       "rt": "on",
-      "repo": "VGLALALA/vodka-rdna",
-      "repo_url": "https://github.com/VGLALALA/vodka-rdna",
+      "repo": null,
+      "repo_url": null,
       "milestones": [
         {
           "key": "loads",
@@ -226,9 +224,7 @@
           "done": true
         }
       ],
-      "gh": {
-        "error": "HTTP 451"
-      }
+      "gh": null
     }
   ],
   "error": null
