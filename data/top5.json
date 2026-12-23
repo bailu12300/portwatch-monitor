@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T09:22:19.010Z",
+  "updated": "2026-12-23T18:37:32.368Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3398,
-    "reports": 5553
+    "testers": 3424,
+    "reports": 5602
   },
-  "fetched_at": "2026-12-23T09:36:07.300117+00:00",
+  "fetched_at": "2026-12-23T18:40:44.034089+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,102 +16,11 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 200,
-      "reports": 226,
-      "fps": "35.0 ~ 37.3",
+      "testers": 207,
+      "reports": 233,
+      "fps": "35.1 ~ 37.2",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
-      "status": "testing",
-      "score": 94.8,
-      "playable": true,
-      "reached": "playable",
-      "testers": 138,
-      "reports": 156,
-      "fps": "27.2 ~ 29.4",
-      "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 1768,
-        "forks": 150,
-        "open_issues": 521,
-        "pushed_at": "2026-12-21T08:28:31Z",
-        "description": null,
-        "fork": false
-      }
-    },
-    {
-      "id": "vodka",
-      "name": "vodka",
-      "status": "testing",
-      "score": 94.1,
-      "playable": true,
-      "reached": "playable",
-      "testers": 924,
-      "reports": 968,
-      "fps": "29.4 ~ 30.7",
-      "rt": "on",
-      "repo": null,
       "repo_url": null,
       "milestones": [
         {
@@ -146,14 +55,105 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 93.3,
+      "score": 94.1,
       "playable": true,
       "reached": "playable",
-      "testers": 160,
-      "reports": 173,
-      "fps": "28.5 ~ 31.0",
+      "testers": 161,
+      "reports": 174,
+      "fps": "27.4 ~ 31.5",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 93.9,
+      "playable": true,
+      "reached": "playable",
+      "testers": 149,
+      "reports": 167,
+      "fps": "27.1 ~ 29.5",
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 1836,
+        "forks": 163,
+        "open_issues": 550,
+        "pushed_at": "2026-12-21T08:28:31Z",
+        "description": null,
+        "fork": false
+      }
+    },
+    {
+      "id": "vodka",
+      "name": "vodka",
+      "status": "testing",
+      "score": 93.7,
+      "playable": true,
+      "reached": "playable",
+      "testers": 937,
+      "reports": 981,
+      "fps": "29.3 ~ 30.6",
+      "rt": "on",
+      "repo": null,
       "repo_url": null,
       "milestones": [
         {
@@ -188,12 +188,12 @@
       "id": "vodka-rdna",
       "name": "vodka-rdna",
       "status": "testing",
-      "score": 92.4,
+      "score": 92.2,
       "playable": true,
       "reached": "playable",
-      "testers": 117,
-      "reports": 133,
-      "fps": "30.7 ~ 33.7",
+      "testers": 118,
+      "reports": 134,
+      "fps": "30.9 ~ 34.1",
       "rt": "on",
       "repo": null,
       "repo_url": null,
