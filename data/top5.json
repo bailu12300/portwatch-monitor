@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-23T18:37:32.368Z",
+  "updated": "2026-12-24T01:07:31.965Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3424,
-    "reports": 5602
+    "testers": 3439,
+    "reports": 5628
   },
-  "fetched_at": "2026-12-23T18:40:44.034089+00:00",
+  "fetched_at": "2026-12-24T01:10:52.229530+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 97.2,
+      "score": 97.5,
       "playable": true,
       "reached": "playable",
-      "testers": 207,
-      "reports": 233,
-      "fps": "35.1 ~ 37.2",
+      "testers": 212,
+      "reports": 238,
+      "fps": "35.3 ~ 37.4",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -58,11 +58,53 @@
       "score": 94.1,
       "playable": true,
       "reached": "playable",
-      "testers": 161,
-      "reports": 174,
-      "fps": "27.4 ~ 31.5",
+      "testers": 164,
+      "reports": 177,
+      "fps": "27.6 ~ 31.4",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "vodka",
+      "name": "vodka",
+      "status": "testing",
+      "score": 93.9,
+      "playable": true,
+      "reached": "playable",
+      "testers": 945,
+      "reports": 989,
+      "fps": "29.2 ~ 30.5",
+      "rt": "on",
+      "repo": null,
       "repo_url": null,
       "milestones": [
         {
@@ -97,12 +139,12 @@
       "id": "larp-more-better",
       "name": "larp-more-better",
       "status": "testing",
-      "score": 93.9,
+      "score": 93.7,
       "playable": true,
       "reached": "playable",
-      "testers": 149,
-      "reports": 167,
-      "fps": "27.1 ~ 29.5",
+      "testers": 154,
+      "reports": 172,
+      "fps": "27.0 ~ 29.3",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -134,66 +176,24 @@
         }
       ],
       "gh": {
-        "stars": 1836,
-        "forks": 163,
-        "open_issues": 550,
+        "stars": 1869,
+        "forks": 166,
+        "open_issues": 564,
         "pushed_at": "2026-12-21T08:28:31Z",
         "description": null,
         "fork": false
       }
     },
     {
-      "id": "vodka",
-      "name": "vodka",
-      "status": "testing",
-      "score": 93.7,
-      "playable": true,
-      "reached": "playable",
-      "testers": 937,
-      "reports": 981,
-      "fps": "29.3 ~ 30.6",
-      "rt": "on",
-      "repo": null,
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
       "id": "vodka-rdna",
       "name": "vodka-rdna",
       "status": "testing",
-      "score": 92.2,
+      "score": 91.4,
       "playable": true,
       "reached": "playable",
-      "testers": 118,
-      "reports": 134,
-      "fps": "30.9 ~ 34.1",
+      "testers": 119,
+      "reports": 135,
+      "fps": "30.9 ~ 34.3",
       "rt": "on",
       "repo": null,
       "repo_url": null,
