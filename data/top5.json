@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T01:07:31.965Z",
+  "updated": "2026-12-24T09:37:17.754Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3439,
-    "reports": 5628
+    "testers": 3443,
+    "reports": 5650
   },
-  "fetched_at": "2026-12-24T01:10:52.229530+00:00",
+  "fetched_at": "2026-12-24T09:52:06.606558+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,9 +16,9 @@
       "score": 97.5,
       "playable": true,
       "reached": "playable",
-      "testers": 212,
-      "reports": 238,
-      "fps": "35.3 ~ 37.4",
+      "testers": 214,
+      "reports": 240,
+      "fps": "35.3 ~ 37.3",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -55,56 +55,14 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 94.1,
+      "score": 95.1,
       "playable": true,
       "reached": "playable",
-      "testers": 164,
-      "reports": 177,
-      "fps": "27.6 ~ 31.4",
+      "testers": 165,
+      "reports": 178,
+      "fps": "28.2 ~ 31.0",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
-      "id": "vodka",
-      "name": "vodka",
-      "status": "testing",
-      "score": 93.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 945,
-      "reports": 989,
-      "fps": "29.2 ~ 30.5",
-      "rt": "on",
-      "repo": null,
       "repo_url": null,
       "milestones": [
         {
@@ -139,12 +97,12 @@
       "id": "larp-more-better",
       "name": "larp-more-better",
       "status": "testing",
-      "score": 93.7,
+      "score": 94.1,
       "playable": true,
       "reached": "playable",
-      "testers": 154,
-      "reports": 172,
-      "fps": "27.0 ~ 29.3",
+      "testers": 157,
+      "reports": 175,
+      "fps": "27.2 ~ 29.8",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -176,24 +134,24 @@
         }
       ],
       "gh": {
-        "stars": 1869,
-        "forks": 166,
-        "open_issues": 564,
+        "stars": 1902,
+        "forks": 167,
+        "open_issues": 577,
         "pushed_at": "2026-12-21T08:28:31Z",
         "description": null,
         "fork": false
       }
     },
     {
-      "id": "vodka-rdna",
-      "name": "vodka-rdna",
+      "id": "vodka",
+      "name": "vodka",
       "status": "testing",
-      "score": 91.4,
+      "score": 93.4,
       "playable": true,
       "reached": "playable",
-      "testers": 119,
-      "reports": 135,
-      "fps": "30.9 ~ 34.3",
+      "testers": 947,
+      "reports": 991,
+      "fps": "28.6 ~ 29.8",
       "rt": "on",
       "repo": null,
       "repo_url": null,
@@ -225,6 +183,55 @@
         }
       ],
       "gh": null
+    },
+    {
+      "id": "hyperport",
+      "name": "hyperport",
+      "status": "testing",
+      "score": 92.4,
+      "playable": true,
+      "reached": "playable",
+      "testers": 11,
+      "reports": 22,
+      "fps": "24.2 ~ 29.3",
+      "rt": "on",
+      "repo": "mr-zetra/hyperport",
+      "repo_url": "https://github.com/mr-zetra/hyperport",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 10,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-12-24T03:16:00Z",
+        "description": "Best Stable EXE with PC Launcher - PC Port - https://discord.gg/7GHXcYNsvw - https://fluxer.gg/zz5sPPmL",
+        "fork": false
+      }
     }
   ],
   "error": null
