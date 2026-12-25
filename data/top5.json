@@ -1,14 +1,56 @@
 {
-  "updated": "2026-12-25T09:52:33.699Z",
+  "updated": "2026-12-25T18:07:16.494Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3507,
-    "reports": 5784
+    "testers": 3524,
+    "reports": 5838
   },
-  "fetched_at": "2026-12-25T09:54:44.989422+00:00",
+  "fetched_at": "2026-12-25T18:21:14.731182+00:00",
   "collector": "github-actions",
   "top5": [
+    {
+      "id": "darner",
+      "name": "Darner",
+      "status": "testing",
+      "score": 97.2,
+      "playable": true,
+      "reached": "playable",
+      "testers": 178,
+      "reports": 179,
+      "fps": "27.5 ~ 33.1",
+      "rt": "on",
+      "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
     {
       "id": "pengvin",
       "name": "PengVIn",
@@ -16,9 +58,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 226,
-      "reports": 252,
-      "fps": "35.1 ~ 37.2",
+      "testers": 227,
+      "reports": 253,
+      "fps": "35.1 ~ 37.0",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -55,12 +97,12 @@
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 95.2,
+      "score": 94.8,
       "playable": true,
       "reached": "playable",
-      "testers": 174,
-      "reports": 187,
-      "fps": "28.7 ~ 32.2",
+      "testers": 177,
+      "reports": 190,
+      "fps": "28.6 ~ 31.6",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -94,66 +136,17 @@
       "gh": null
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
+      "id": "coroq",
+      "name": "coroq",
       "status": "testing",
-      "score": 93.6,
+      "score": 93.4,
       "playable": true,
       "reached": "playable",
-      "testers": 181,
-      "reports": 200,
-      "fps": "26.7 ~ 29.1",
+      "testers": 40,
+      "reports": 41,
+      "fps": "25.1 ~ 29.2",
       "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 2171,
-        "forks": 198,
-        "open_issues": 481,
-        "pushed_at": "2026-12-25T05:44:02Z",
-        "description": null,
-        "fork": false
-      }
-    },
-    {
-      "id": "vodka-rdna",
-      "name": "vodka-rdna",
-      "status": "testing",
-      "score": 90.8,
-      "playable": true,
-      "reached": "playable",
-      "testers": 119,
-      "reports": 135,
-      "fps": "30.8 ~ 36.0",
-      "rt": "on",
-      "repo": null,
+      "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
       "repo_url": null,
       "milestones": [
         {
@@ -185,18 +178,18 @@
       "gh": null
     },
     {
-      "id": "darlinglucia",
-      "name": "DarlingLucia",
+      "id": "yotikz",
+      "name": "yotikz",
       "status": "testing",
-      "score": 90.5,
+      "score": 93.3,
       "playable": true,
       "reached": "playable",
-      "testers": 38,
-      "reports": 50,
-      "fps": "23.1 ~ 27.2",
+      "testers": 58,
+      "reports": 78,
+      "fps": "23.1 ~ 27.6",
       "rt": "on",
-      "repo": "Praisser/DarlingLucia",
-      "repo_url": "https://github.com/Praisser/DarlingLucia",
+      "repo": "Kosko4578/yotikz",
+      "repo_url": "https://github.com/Kosko4578/yotikz",
       "milestones": [
         {
           "key": "loads",
@@ -225,11 +218,11 @@
         }
       ],
       "gh": {
-        "stars": 60,
-        "forks": 5,
-        "open_issues": 1,
-        "pushed_at": "2026-12-25T06:26:45Z",
-        "description": "A Port For Running Xbox Title On Pc ",
+        "stars": 79,
+        "forks": 7,
+        "open_issues": 24,
+        "pushed_at": "2026-12-25T11:47:58Z",
+        "description": "Compatibility layer for Windows, made for average PCs (8 GB GPU, 16 GB RAM)",
         "fork": false
       }
     }
