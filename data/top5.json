@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T18:07:06.745Z",
+  "updated": "2026-12-25T00:52:32.970Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3467,
-    "reports": 5699
+    "testers": 3497,
+    "reports": 5758
   },
-  "fetched_at": "2026-12-24T18:20:13.512322+00:00",
+  "fetched_at": "2026-12-25T01:05:29.143964+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,9 +16,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 220,
-      "reports": 246,
-      "fps": "35.4 ~ 37.5",
+      "testers": 224,
+      "reports": 250,
+      "fps": "35.4 ~ 37.6",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -58,9 +58,9 @@
       "score": 95.2,
       "playable": true,
       "reached": "playable",
-      "testers": 170,
-      "reports": 183,
-      "fps": "28.2 ~ 31.4",
+      "testers": 171,
+      "reports": 184,
+      "fps": "28.5 ~ 32.0",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -100,9 +100,9 @@
       "score": 93.6,
       "playable": true,
       "reached": "playable",
-      "testers": 166,
-      "reports": 184,
-      "fps": "26.6 ~ 29.1",
+      "testers": 180,
+      "reports": 198,
+      "fps": "26.8 ~ 29.1",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -134,9 +134,9 @@
         }
       ],
       "gh": {
-        "stars": 2034,
-        "forks": 181,
-        "open_issues": 594,
+        "stars": 2099,
+        "forks": 188,
+        "open_issues": 630,
         "pushed_at": "2026-12-21T08:28:31Z",
         "description": null,
         "fork": false
@@ -151,7 +151,7 @@
       "reached": "playable",
       "testers": 119,
       "reports": 135,
-      "fps": "31.0 ~ 35.7",
+      "fps": "30.8 ~ 35.9",
       "rt": "on",
       "repo": null,
       "repo_url": null,
@@ -188,12 +188,12 @@
       "id": "darlinglucia",
       "name": "DarlingLucia",
       "status": "testing",
-      "score": 90.5,
+      "score": 90.3,
       "playable": true,
       "reached": "playable",
       "testers": 38,
       "reports": 50,
-      "fps": "23.2 ~ 27.1",
+      "fps": "22.9 ~ 27.0",
       "rt": "on",
       "repo": "Praisser/DarlingLucia",
       "repo_url": "https://github.com/Praisser/DarlingLucia",
@@ -225,10 +225,10 @@
         }
       ],
       "gh": {
-        "stars": 57,
+        "stars": 58,
         "forks": 4,
-        "open_issues": 2,
-        "pushed_at": "2026-12-24T10:12:00Z",
+        "open_issues": 1,
+        "pushed_at": "2026-12-24T20:10:42Z",
         "description": "A Port For Running Xbox Title On Pc ",
         "fork": false
       }
