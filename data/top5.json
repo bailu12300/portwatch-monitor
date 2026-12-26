@@ -1,56 +1,14 @@
 {
-  "updated": "2026-12-25T18:07:16.494Z",
+  "updated": "2026-12-26T00:52:18.661Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 3524,
-    "reports": 5838
+    "testers": 1815,
+    "reports": 2855
   },
-  "fetched_at": "2026-12-25T18:21:14.731182+00:00",
+  "fetched_at": "2026-12-26T00:55:14.671336+00:00",
   "collector": "github-actions",
   "top5": [
-    {
-      "id": "darner",
-      "name": "Darner",
-      "status": "testing",
-      "score": 97.2,
-      "playable": true,
-      "reached": "playable",
-      "testers": 178,
-      "reports": 179,
-      "fps": "27.5 ~ 33.1",
-      "rt": "on",
-      "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
     {
       "id": "pengvin",
       "name": "PengVIn",
@@ -58,9 +16,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 227,
-      "reports": 253,
-      "fps": "35.1 ~ 37.0",
+      "testers": 235,
+      "reports": 261,
+      "fps": "34.4 ~ 36.7",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -100,9 +58,9 @@
       "score": 94.8,
       "playable": true,
       "reached": "playable",
-      "testers": 177,
-      "reports": 190,
-      "fps": "28.6 ~ 31.6",
+      "testers": 147,
+      "reports": 158,
+      "fps": "29.6 ~ 32.3",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -136,15 +94,113 @@
       "gh": null
     },
     {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 93.6,
+      "playable": true,
+      "reached": "playable",
+      "testers": 194,
+      "reports": 213,
+      "fps": "26.6 ~ 29.1",
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 2273,
+        "forks": 205,
+        "open_issues": 526,
+        "pushed_at": "2026-12-25T05:44:02Z",
+        "description": null,
+        "fork": false
+      }
+    },
+    {
+      "id": "suspect",
+      "name": "Suspect",
+      "status": "testing",
+      "score": 93.5,
+      "playable": true,
+      "reached": "playable",
+      "testers": 26,
+      "reports": 26,
+      "fps": "25.2 ~ 29.0",
+      "rt": "on",
+      "repo": "DKSus17/Suspect",
+      "repo_url": "https://github.com/DKSus17/Suspect",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 114,
+        "forks": 2,
+        "open_issues": 15,
+        "pushed_at": "2026-12-25T16:35:02Z",
+        "description": "Free, open source engine and launcher for Windows x64 that run your own copy of the game, optimized for NVIDIA graphics cards. DLSS and Reflex included. Version 2.3.0. Community: https://fluxer.gg/yH120KAu",
+        "fork": false
+      }
+    },
+    {
       "id": "coroq",
       "name": "coroq",
       "status": "testing",
-      "score": 93.4,
+      "score": 93.2,
       "playable": true,
       "reached": "playable",
-      "testers": 40,
-      "reports": 41,
-      "fps": "25.1 ~ 29.2",
+      "testers": 53,
+      "reports": 54,
+      "fps": "25.9 ~ 29.3",
       "rt": "on",
       "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
       "repo_url": null,
@@ -176,55 +232,6 @@
         }
       ],
       "gh": null
-    },
-    {
-      "id": "yotikz",
-      "name": "yotikz",
-      "status": "testing",
-      "score": 93.3,
-      "playable": true,
-      "reached": "playable",
-      "testers": 58,
-      "reports": 78,
-      "fps": "23.1 ~ 27.6",
-      "rt": "on",
-      "repo": "Kosko4578/yotikz",
-      "repo_url": "https://github.com/Kosko4578/yotikz",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 79,
-        "forks": 7,
-        "open_issues": 24,
-        "pushed_at": "2026-12-25T11:47:58Z",
-        "description": "Compatibility layer for Windows, made for average PCs (8 GB GPU, 16 GB RAM)",
-        "fork": false
-      }
     }
   ],
   "error": null
