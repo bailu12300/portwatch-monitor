@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T17:07:17.976Z",
+  "updated": "2026-12-26T21:22:15.370Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1836,
-    "reports": 2934
+    "testers": 1826,
+    "reports": 2925
   },
-  "fetched_at": "2026-12-26T17:21:33.899503+00:00",
+  "fetched_at": "2026-12-26T21:24:46.529211+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,53 +16,11 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 246,
-      "reports": 272,
-      "fps": "35.1 ~ 37.1",
+      "testers": 249,
+      "reports": 275,
+      "fps": "35.3 ~ 37.3",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
-      "id": "victory-bogdy",
-      "name": "victory-bogdy",
-      "status": "testing",
-      "score": 94.6,
-      "playable": true,
-      "reached": "playable",
-      "testers": 152,
-      "reports": 163,
-      "fps": "29.4 ~ 32.1",
-      "rt": "on",
-      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
       "milestones": [
         {
@@ -97,12 +55,12 @@
       "id": "larp-more-better",
       "name": "larp-more-better",
       "status": "testing",
-      "score": 94.5,
+      "score": 95.1,
       "playable": true,
       "reached": "playable",
-      "testers": 218,
-      "reports": 237,
-      "fps": "27.0 ~ 29.4",
+      "testers": 222,
+      "reports": 241,
+      "fps": "27.2 ~ 29.6",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -134,27 +92,69 @@
         }
       ],
       "gh": {
-        "stars": 2474,
-        "forks": 221,
-        "open_issues": 646,
+        "stars": 2539,
+        "forks": 227,
+        "open_issues": 719,
         "pushed_at": "2026-12-26T16:20:23Z",
         "description": null,
         "fork": false
       }
     },
     {
-      "id": "recompdev-tequila",
-      "name": "tequila",
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
       "status": "testing",
-      "score": 93.9,
+      "score": 94.6,
       "playable": true,
       "reached": "playable",
-      "testers": 34,
-      "reports": 35,
-      "fps": "25.8 ~ 29.1",
+      "testers": 158,
+      "reports": 168,
+      "fps": "29.9 ~ 32.5",
       "rt": "on",
-      "repo": "recompdev/tequila",
-      "repo_url": "https://github.com/recompdev/tequila",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "mandy",
+      "name": "mandy",
+      "status": "testing",
+      "score": 93.5,
+      "playable": true,
+      "reached": "playable",
+      "testers": 13,
+      "reports": 13,
+      "fps": "25.2 ~ 30.5",
+      "rt": "on",
+      "repo": "MandyFR/mandy",
+      "repo_url": "https://github.com/MandyFR/mandy",
       "milestones": [
         {
           "key": "loads",
@@ -183,11 +183,11 @@
         }
       ],
       "gh": {
-        "stars": 973,
-        "forks": 61,
-        "open_issues": 72,
-        "pushed_at": "2026-12-26T05:30:31Z",
-        "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+        "stars": 8,
+        "forks": 4,
+        "open_issues": 0,
+        "pushed_at": "2026-12-26T20:27:18Z",
+        "description": "Mandy - mirror of the Forgejo repository (no game data, see AGENTS.md) - portwatch-verify-z0oystngcqao",
         "fork": false
       }
     },
@@ -195,12 +195,12 @@
       "id": "suspect",
       "name": "Suspect",
       "status": "testing",
-      "score": 93,
+      "score": 93.5,
       "playable": true,
       "reached": "playable",
-      "testers": 42,
-      "reports": 42,
-      "fps": "25.4 ~ 28.3",
+      "testers": 45,
+      "reports": 45,
+      "fps": "25.5 ~ 28.5",
       "rt": "on",
       "repo": "DKSus17/Suspect",
       "repo_url": "https://github.com/DKSus17/Suspect",
@@ -232,10 +232,10 @@
         }
       ],
       "gh": {
-        "stars": 166,
+        "stars": 184,
         "forks": 5,
-        "open_issues": 19,
-        "pushed_at": "2026-12-26T13:51:44Z",
+        "open_issues": 20,
+        "pushed_at": "2026-12-26T19:10:44Z",
         "description": "Free, open source engine and launcher for Windows x64 that run your own copy of the game, optimized for NVIDIA graphics cards. DLSS and Reflex included. Version 2.4.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
