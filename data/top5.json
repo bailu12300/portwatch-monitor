@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T00:52:18.661Z",
+  "updated": "2026-12-26T09:22:09.368Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1815,
-    "reports": 2855
+    "testers": 1844,
+    "reports": 2931
   },
-  "fetched_at": "2026-12-26T00:55:14.671336+00:00",
+  "fetched_at": "2026-12-26T09:27:16.004784+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,9 +16,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 235,
-      "reports": 261,
-      "fps": "34.4 ~ 36.7",
+      "testers": 241,
+      "reports": 267,
+      "fps": "34.6 ~ 36.9",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -52,15 +52,113 @@
       "gh": null
     },
     {
+      "id": "clancy-larp",
+      "name": "clancy-larp",
+      "status": "testing",
+      "score": 96.4,
+      "playable": true,
+      "reached": "playable",
+      "testers": 55,
+      "reports": 67,
+      "fps": "41.8 ~ 50.2",
+      "rt": "on",
+      "repo": "ka1qux/clancy-larp",
+      "repo_url": "https://github.com/ka1qux/clancy-larp",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 598,
+        "forks": 43,
+        "open_issues": 577,
+        "pushed_at": "2026-12-25T16:55:02Z",
+        "description": "Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0-or-later; origins in NOTICE.",
+        "fork": false
+      }
+    },
+    {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 95.8,
+      "playable": true,
+      "reached": "playable",
+      "testers": 205,
+      "reports": 224,
+      "fps": "28.1 ~ 31.0",
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 2322,
+        "forks": 206,
+        "open_issues": 538,
+        "pushed_at": "2026-12-25T05:44:02Z",
+        "description": null,
+        "fork": false
+      }
+    },
+    {
       "id": "victory-bogdy",
       "name": "victory-bogdy",
       "status": "testing",
-      "score": 94.8,
+      "score": 94.6,
       "playable": true,
       "reached": "playable",
-      "testers": 147,
-      "reports": 158,
-      "fps": "29.6 ~ 32.3",
+      "testers": 151,
+      "reports": 162,
+      "fps": "29.1 ~ 32.1",
       "rt": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
@@ -94,64 +192,15 @@
       "gh": null
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
-      "status": "testing",
-      "score": 93.6,
-      "playable": true,
-      "reached": "playable",
-      "testers": 194,
-      "reports": 213,
-      "fps": "26.6 ~ 29.1",
-      "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 2273,
-        "forks": 205,
-        "open_issues": 526,
-        "pushed_at": "2026-12-25T05:44:02Z",
-        "description": null,
-        "fork": false
-      }
-    },
-    {
       "id": "suspect",
       "name": "Suspect",
       "status": "testing",
-      "score": 93.5,
+      "score": 93.4,
       "playable": true,
       "reached": "playable",
-      "testers": 26,
-      "reports": 26,
-      "fps": "25.2 ~ 29.0",
+      "testers": 39,
+      "reports": 39,
+      "fps": "25.2 ~ 28.8",
       "rt": "on",
       "repo": "DKSus17/Suspect",
       "repo_url": "https://github.com/DKSus17/Suspect",
@@ -183,55 +232,13 @@
         }
       ],
       "gh": {
-        "stars": 114,
-        "forks": 2,
-        "open_issues": 15,
+        "stars": 144,
+        "forks": 3,
+        "open_issues": 17,
         "pushed_at": "2026-12-25T16:35:02Z",
         "description": "Free, open source engine and launcher for Windows x64 that run your own copy of the game, optimized for NVIDIA graphics cards. DLSS and Reflex included. Version 2.3.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
-    },
-    {
-      "id": "coroq",
-      "name": "coroq",
-      "status": "testing",
-      "score": 93.2,
-      "playable": true,
-      "reached": "playable",
-      "testers": 53,
-      "reports": 54,
-      "fps": "25.9 ~ 29.3",
-      "rt": "on",
-      "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
     }
   ],
   "error": null
