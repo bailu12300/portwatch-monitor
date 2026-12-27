@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T04:22:33.380Z",
+  "updated": "2026-12-27T12:37:19.922Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1819,
-    "reports": 2934
+    "testers": 1818,
+    "reports": 2936
   },
-  "fetched_at": "2026-12-27T04:27:41.661630+00:00",
+  "fetched_at": "2026-12-27T12:42:15.154263+00:00",
   "collector": "github-actions",
   "top5": [
     {
@@ -16,9 +16,9 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 253,
-      "reports": 279,
-      "fps": "35.3 ~ 37.3",
+      "testers": 257,
+      "reports": 283,
+      "fps": "35.5 ~ 37.7",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -52,18 +52,18 @@
       "gh": null
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
+      "id": "vodka-continued",
+      "name": "vodka-continued",
       "status": "testing",
-      "score": 94.5,
+      "score": 95.8,
       "playable": true,
       "reached": "playable",
-      "testers": 234,
-      "reports": 253,
-      "fps": "26.9 ~ 29.1",
+      "testers": 39,
+      "reports": 40,
+      "fps": "30.7 ~ 35.2",
       "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "repo": "codefloe.com/ClemEsBot1/vodka-continued",
+      "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
       "milestones": [
         {
           "key": "loads",
@@ -92,115 +92,19 @@
         }
       ],
       "gh": {
-        "stars": 2607,
-        "forks": 235,
-        "open_issues": 796,
-        "pushed_at": "2026-12-26T16:20:23Z",
-        "description": null,
-        "fork": false
-      }
-    },
-    {
-      "id": "victory-bogdy",
-      "name": "victory-bogdy",
-      "status": "testing",
-      "score": 94.4,
-      "playable": true,
-      "reached": "playable",
-      "testers": 159,
-      "reports": 169,
-      "fps": "30.1 ~ 32.6",
-      "rt": "on",
-      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
-      "id": "mandy",
-      "name": "mandy",
-      "status": "testing",
-      "score": 93.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 15,
-      "reports": 15,
-      "fps": "25.7 ~ 30.8",
-      "rt": "on",
-      "repo": "MandyFR/mandy",
-      "repo_url": "https://github.com/MandyFR/mandy",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 8,
-        "forks": 5,
-        "open_issues": 0,
-        "pushed_at": "2026-12-27T03:02:24Z",
-        "description": "Mandy - mirror of the Forgejo repository (no game data, see AGENTS.md) - portwatch-verify-z0oystngcqao",
-        "fork": false
+        "error": "HTTP 404"
       }
     },
     {
       "id": "suspect",
       "name": "Suspect",
       "status": "testing",
-      "score": 93.8,
+      "score": 94.9,
       "playable": true,
       "reached": "playable",
-      "testers": 49,
-      "reports": 49,
-      "fps": "25.6 ~ 28.4",
+      "testers": 54,
+      "reports": 54,
+      "fps": "26.0 ~ 29.0",
       "rt": "on",
       "repo": "DKSus17/Suspect",
       "repo_url": "https://github.com/DKSus17/Suspect",
@@ -232,13 +136,104 @@
         }
       ],
       "gh": {
-        "stars": 206,
-        "forks": 6,
-        "open_issues": 21,
+        "stars": 237,
+        "forks": 7,
+        "open_issues": 29,
         "pushed_at": "2026-12-26T19:10:44Z",
         "description": "Free, open source engine and launcher for Windows x64 that run your own copy of the game, optimized for NVIDIA graphics cards. DLSS and Reflex included. Version 2.4.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
+    },
+    {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 94.4,
+      "playable": true,
+      "reached": "playable",
+      "testers": 242,
+      "reports": 261,
+      "fps": "26.9 ~ 29.3",
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 2655,
+        "forks": 242,
+        "open_issues": 838,
+        "pushed_at": "2026-12-26T16:20:23Z",
+        "description": null,
+        "fork": false
+      }
+    },
+    {
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
+      "status": "testing",
+      "score": 94.3,
+      "playable": true,
+      "reached": "playable",
+      "testers": 163,
+      "reports": 173,
+      "fps": "29.5 ~ 32.3",
+      "rt": "on",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
     }
   ],
   "error": null
