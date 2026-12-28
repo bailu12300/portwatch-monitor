@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-28T10:37:24.679Z",
+  "updated": "2026-12-28T21:52:18.442Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1809,
-    "reports": 2970
+    "testers": 1850,
+    "reports": 3061
   },
-  "fetched_at": "2026-12-28T10:52:30.303282+00:00",
+  "fetched_at": "2026-12-28T21:59:17.709997+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 96.6,
+      "score": 96.4,
       "playable": true,
       "reached": "playable",
-      "testers": 263,
-      "reports": 300,
-      "fps": "35.7 ~ 39.0",
+      "testers": 279,
+      "reports": 316,
+      "fps": "36.5 ~ 39.1",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -52,15 +52,64 @@
       "gh": null
     },
     {
-      "id": "suspect",
-      "name": "Suspect",
+      "id": "recompdev-tequila",
+      "name": "tequila",
       "status": "testing",
       "score": 96.4,
       "playable": true,
       "reached": "playable",
-      "testers": 69,
-      "reports": 75,
-      "fps": "27.0 ~ 30.1",
+      "testers": 87,
+      "reports": 98,
+      "fps": "28.6 ~ 31.7",
+      "rt": "on",
+      "repo": "recompdev/tequila",
+      "repo_url": "https://github.com/recompdev/tequila",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 1819,
+        "forks": 119,
+        "open_issues": 222,
+        "pushed_at": "2026-12-28T21:29:59Z",
+        "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+        "fork": false
+      }
+    },
+    {
+      "id": "suspect",
+      "name": "Suspect",
+      "status": "testing",
+      "score": 95.8,
+      "playable": true,
+      "reached": "playable",
+      "testers": 109,
+      "reports": 115,
+      "fps": "27.4 ~ 30.0",
       "rt": "on",
       "repo": "DKSus17/Suspect",
       "repo_url": "https://github.com/DKSus17/Suspect",
@@ -92,10 +141,10 @@
         }
       ],
       "gh": {
-        "stars": 330,
-        "forks": 11,
-        "open_issues": 45,
-        "pushed_at": "2026-12-27T20:51:31Z",
+        "stars": 497,
+        "forks": 30,
+        "open_issues": 72,
+        "pushed_at": "2026-12-28T19:27:01Z",
         "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
@@ -104,12 +153,12 @@
       "id": "vodka-continued",
       "name": "vodka-continued",
       "status": "testing",
-      "score": 95.7,
+      "score": 95.8,
       "playable": true,
       "reached": "playable",
-      "testers": 149,
-      "reports": 176,
-      "fps": "28.9 ~ 31.2",
+      "testers": 175,
+      "reports": 203,
+      "fps": "29.3 ~ 31.3",
       "rt": "on",
       "repo": "codefloe.com/ClemEsBot1/vodka-continued",
       "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
@@ -151,9 +200,9 @@
       "score": 94.9,
       "playable": true,
       "reached": "playable",
-      "testers": 248,
-      "reports": 280,
-      "fps": "27.7 ~ 30.4",
+      "testers": 253,
+      "reports": 286,
+      "fps": "27.8 ~ 30.4",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -185,60 +234,11 @@
         }
       ],
       "gh": {
-        "stars": 2723,
-        "forks": 252,
-        "open_issues": 918,
+        "stars": 2771,
+        "forks": 254,
+        "open_issues": 938,
         "pushed_at": "2026-12-26T16:20:23Z",
         "description": null,
-        "fork": false
-      }
-    },
-    {
-      "id": "recompdev-tequila",
-      "name": "tequila",
-      "status": "testing",
-      "score": 94.2,
-      "playable": true,
-      "reached": "playable",
-      "testers": 65,
-      "reports": 76,
-      "fps": "26.3 ~ 29.6",
-      "rt": "on",
-      "repo": "recompdev/tequila",
-      "repo_url": "https://github.com/recompdev/tequila",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 1539,
-        "forks": 99,
-        "open_issues": 161,
-        "pushed_at": "2026-12-28T04:35:42Z",
-        "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
         "fork": false
       }
     }
