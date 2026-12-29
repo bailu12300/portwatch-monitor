@@ -1,73 +1,24 @@
 {
-  "updated": "2026-12-29T05:52:32.265Z",
+  "updated": "2026-12-29T14:52:33.285Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1875,
-    "reports": 3112
+    "testers": 1822,
+    "reports": 2878
   },
-  "fetched_at": "2026-12-29T05:59:05.942961+00:00",
+  "fetched_at": "2026-12-29T14:52:47.502229+00:00",
   "collector": "github-actions",
   "top5": [
-    {
-      "id": "suspect",
-      "name": "Suspect",
-      "status": "testing",
-      "score": 96.4,
-      "playable": true,
-      "reached": "playable",
-      "testers": 123,
-      "reports": 131,
-      "fps": "27.8 ~ 30.4",
-      "rt": "on",
-      "repo": "DKSus17/Suspect",
-      "repo_url": "https://github.com/DKSus17/Suspect",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 543,
-        "forks": 31,
-        "open_issues": 82,
-        "pushed_at": "2026-12-29T02:54:27Z",
-        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
-        "fork": false
-      }
-    },
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 96,
+      "score": 98.3,
       "playable": true,
       "reached": "playable",
-      "testers": 285,
-      "reports": 323,
-      "fps": "36.3 ~ 39.2",
+      "testers": 278,
+      "reports": 317,
+      "fps": null,
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -101,15 +52,64 @@
       "gh": null
     },
     {
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "status": "testing",
+      "score": 97.2,
+      "playable": true,
+      "reached": "playable",
+      "testers": 240,
+      "reports": 276,
+      "fps": null,
+      "rt": "on",
+      "repo": "larp-more-better/larp-more-better",
+      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 2818,
+        "forks": 262,
+        "open_issues": 956,
+        "pushed_at": "2026-12-26T16:20:23Z",
+        "description": null,
+        "fork": false
+      }
+    },
+    {
       "id": "vodka-continued",
       "name": "vodka-continued",
       "status": "testing",
-      "score": 95.8,
+      "score": 96.9,
       "playable": true,
       "reached": "playable",
-      "testers": 198,
-      "reports": 227,
-      "fps": "29.2 ~ 31.2",
+      "testers": 184,
+      "reports": 214,
+      "fps": null,
       "rt": "on",
       "repo": "codefloe.com/ClemEsBot1/vodka-continued",
       "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
@@ -145,18 +145,18 @@
       }
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
       "status": "testing",
-      "score": 95.3,
+      "score": 96.5,
       "playable": true,
       "reached": "playable",
-      "testers": 259,
-      "reports": 292,
-      "fps": "27.3 ~ 30.3",
+      "testers": 166,
+      "reports": 187,
+      "fps": null,
       "rt": "on",
-      "repo": "larp-more-better/larp-more-better",
-      "repo_url": "https://github.com/larp-more-better/larp-more-better",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
       "milestones": [
         {
           "key": "loads",
@@ -184,28 +184,21 @@
           "done": true
         }
       ],
-      "gh": {
-        "stars": 2779,
-        "forks": 256,
-        "open_issues": 942,
-        "pushed_at": "2026-12-26T16:20:23Z",
-        "description": null,
-        "fork": false
-      }
+      "gh": null
     },
     {
-      "id": "mandy",
-      "name": "mandy",
+      "id": "suspect",
+      "name": "Suspect",
       "status": "testing",
-      "score": 94.8,
+      "score": 96.4,
       "playable": true,
       "reached": "playable",
-      "testers": 36,
-      "reports": 37,
-      "fps": "28.9 ~ 33.4",
+      "testers": 105,
+      "reports": 123,
+      "fps": null,
       "rt": "on",
-      "repo": "MandyFR/mandy",
-      "repo_url": "https://github.com/MandyFR/mandy",
+      "repo": "DKSus17/Suspect",
+      "repo_url": "https://github.com/DKSus17/Suspect",
       "milestones": [
         {
           "key": "loads",
@@ -234,11 +227,11 @@
         }
       ],
       "gh": {
-        "stars": 19,
-        "forks": 6,
-        "open_issues": 1,
-        "pushed_at": "2026-12-29T05:41:59Z",
-        "description": "Mandy - mirror of the Forgejo repository (no game data, see AGENTS.md) - portwatch-verify-z0oystngcqao",
+        "stars": 583,
+        "forks": 39,
+        "open_issues": 99,
+        "pushed_at": "2026-12-29T14:10:37Z",
+        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
     }
