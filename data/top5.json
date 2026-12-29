@@ -1,24 +1,73 @@
 {
-  "updated": "2026-12-28T21:52:18.442Z",
+  "updated": "2026-12-29T05:52:32.265Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1850,
-    "reports": 3061
+    "testers": 1875,
+    "reports": 3112
   },
-  "fetched_at": "2026-12-28T21:59:17.709997+00:00",
+  "fetched_at": "2026-12-29T05:59:05.942961+00:00",
   "collector": "github-actions",
   "top5": [
     {
-      "id": "pengvin",
-      "name": "PengVIn",
+      "id": "suspect",
+      "name": "Suspect",
       "status": "testing",
       "score": 96.4,
       "playable": true,
       "reached": "playable",
-      "testers": 279,
-      "reports": 316,
-      "fps": "36.5 ~ 39.1",
+      "testers": 123,
+      "reports": 131,
+      "fps": "27.8 ~ 30.4",
+      "rt": "on",
+      "repo": "DKSus17/Suspect",
+      "repo_url": "https://github.com/DKSus17/Suspect",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 543,
+        "forks": 31,
+        "open_issues": 82,
+        "pushed_at": "2026-12-29T02:54:27Z",
+        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
+        "fork": false
+      }
+    },
+    {
+      "id": "pengvin",
+      "name": "PengVIn",
+      "status": "testing",
+      "score": 96,
+      "playable": true,
+      "reached": "playable",
+      "testers": 285,
+      "reports": 323,
+      "fps": "36.3 ~ 39.2",
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "repo_url": null,
@@ -52,113 +101,15 @@
       "gh": null
     },
     {
-      "id": "recompdev-tequila",
-      "name": "tequila",
-      "status": "testing",
-      "score": 96.4,
-      "playable": true,
-      "reached": "playable",
-      "testers": 87,
-      "reports": 98,
-      "fps": "28.6 ~ 31.7",
-      "rt": "on",
-      "repo": "recompdev/tequila",
-      "repo_url": "https://github.com/recompdev/tequila",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 1819,
-        "forks": 119,
-        "open_issues": 222,
-        "pushed_at": "2026-12-28T21:29:59Z",
-        "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
-        "fork": false
-      }
-    },
-    {
-      "id": "suspect",
-      "name": "Suspect",
-      "status": "testing",
-      "score": 95.8,
-      "playable": true,
-      "reached": "playable",
-      "testers": 109,
-      "reports": 115,
-      "fps": "27.4 ~ 30.0",
-      "rt": "on",
-      "repo": "DKSus17/Suspect",
-      "repo_url": "https://github.com/DKSus17/Suspect",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 497,
-        "forks": 30,
-        "open_issues": 72,
-        "pushed_at": "2026-12-28T19:27:01Z",
-        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
-        "fork": false
-      }
-    },
-    {
       "id": "vodka-continued",
       "name": "vodka-continued",
       "status": "testing",
       "score": 95.8,
       "playable": true,
       "reached": "playable",
-      "testers": 175,
-      "reports": 203,
-      "fps": "29.3 ~ 31.3",
+      "testers": 198,
+      "reports": 227,
+      "fps": "29.2 ~ 31.2",
       "rt": "on",
       "repo": "codefloe.com/ClemEsBot1/vodka-continued",
       "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
@@ -197,12 +148,12 @@
       "id": "larp-more-better",
       "name": "larp-more-better",
       "status": "testing",
-      "score": 94.9,
+      "score": 95.3,
       "playable": true,
       "reached": "playable",
-      "testers": 253,
-      "reports": 286,
-      "fps": "27.8 ~ 30.4",
+      "testers": 259,
+      "reports": 292,
+      "fps": "27.3 ~ 30.3",
       "rt": "on",
       "repo": "larp-more-better/larp-more-better",
       "repo_url": "https://github.com/larp-more-better/larp-more-better",
@@ -234,11 +185,60 @@
         }
       ],
       "gh": {
-        "stars": 2771,
-        "forks": 254,
-        "open_issues": 938,
+        "stars": 2779,
+        "forks": 256,
+        "open_issues": 942,
         "pushed_at": "2026-12-26T16:20:23Z",
         "description": null,
+        "fork": false
+      }
+    },
+    {
+      "id": "mandy",
+      "name": "mandy",
+      "status": "testing",
+      "score": 94.8,
+      "playable": true,
+      "reached": "playable",
+      "testers": 36,
+      "reports": 37,
+      "fps": "28.9 ~ 33.4",
+      "rt": "on",
+      "repo": "MandyFR/mandy",
+      "repo_url": "https://github.com/MandyFR/mandy",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 19,
+        "forks": 6,
+        "open_issues": 1,
+        "pushed_at": "2026-12-29T05:41:59Z",
+        "description": "Mandy - mirror of the Forgejo repository (no game data, see AGENTS.md) - portwatch-verify-z0oystngcqao",
         "fork": false
       }
     }
