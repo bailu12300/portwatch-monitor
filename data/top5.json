@@ -1,56 +1,14 @@
 {
-  "updated": "2026-12-31T13:52:31.713Z",
+  "updated": "2026-12-31T21:07:31.372Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1627,
-    "reports": 2555
+    "testers": 1584,
+    "reports": 2486
   },
-  "fetched_at": "2026-12-31T13:55:32.679838+00:00",
+  "fetched_at": "2026-12-31T21:13:06.291024+00:00",
   "collector": "github-actions",
   "top5": [
-    {
-      "id": "wingvin",
-      "name": "WingVIn",
-      "status": "testing",
-      "score": 99,
-      "playable": true,
-      "reached": "playable",
-      "testers": 20,
-      "reports": 21,
-      "fps": null,
-      "rt": "on",
-      "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
     {
       "id": "pengvin",
       "name": "PengVIn",
@@ -58,8 +16,8 @@
       "score": 98.6,
       "playable": true,
       "reached": "playable",
-      "testers": 286,
-      "reports": 325,
+      "testers": 285,
+      "reports": 324,
       "fps": null,
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
@@ -94,105 +52,14 @@
       "gh": null
     },
     {
-      "id": "mandy",
-      "name": "mandy",
-      "status": "testing",
-      "score": 96.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 36,
-      "reports": 40,
-      "fps": null,
-      "rt": "on",
-      "repo": "MandyFR/mandy",
-      "repo_url": "https://github.com/MandyFR/mandy",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 59,
-        "forks": 8,
-        "open_issues": 4,
-        "pushed_at": "2026-12-31T09:53:23Z",
-        "description": "Mandy - mirror of the Forgejo repository (no game data, see AGENTS.md) - portwatch-verify-z0oystngcqao",
-        "fork": false
-      }
-    },
-    {
-      "id": "darner",
-      "name": "Darner",
-      "status": "testing",
-      "score": 96.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 73,
-      "reports": 80,
-      "fps": null,
-      "rt": "on",
-      "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
       "id": "suspect",
       "name": "Suspect",
       "status": "testing",
-      "score": 96.9,
+      "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 122,
-      "reports": 141,
+      "testers": 123,
+      "reports": 142,
       "fps": null,
       "rt": "on",
       "repo": "DKSus17/Suspect",
@@ -225,13 +92,141 @@
         }
       ],
       "gh": {
-        "stars": 801,
-        "forks": 65,
-        "open_issues": 141,
-        "pushed_at": "2026-12-31T13:49:30Z",
+        "stars": 822,
+        "forks": 71,
+        "open_issues": 149,
+        "pushed_at": "2026-12-31T20:35:54Z",
         "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
+    },
+    {
+      "id": "wingvin",
+      "name": "WingVIn",
+      "status": "testing",
+      "score": 97.2,
+      "playable": true,
+      "reached": "playable",
+      "testers": 28,
+      "reports": 29,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "vodka-continued",
+      "name": "vodka-continued",
+      "status": "testing",
+      "score": 96.9,
+      "playable": true,
+      "reached": "playable",
+      "testers": 210,
+      "reports": 242,
+      "fps": null,
+      "rt": "on",
+      "repo": "codefloe.com/ClemEsBot1/vodka-continued",
+      "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "error": "HTTP 404"
+      }
+    },
+    {
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
+      "status": "testing",
+      "score": 96.5,
+      "playable": true,
+      "reached": "playable",
+      "testers": 104,
+      "reports": 119,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
     }
   ],
   "error": null
