@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-31T21:07:31.372Z",
+  "updated": "2027-01-01T05:22:20.665Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1584,
-    "reports": 2486
+    "testers": 1547,
+    "reports": 2444
   },
-  "fetched_at": "2026-12-31T21:13:06.291024+00:00",
+  "fetched_at": "2027-01-01T05:29:51.776697+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 98.6,
+      "score": 98.3,
       "playable": true,
       "reached": "playable",
-      "testers": 285,
-      "reports": 324,
+      "testers": 277,
+      "reports": 316,
       "fps": null,
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
@@ -52,14 +52,98 @@
       "gh": null
     },
     {
-      "id": "suspect",
-      "name": "Suspect",
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
       "status": "testing",
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 123,
-      "reports": 142,
+      "testers": 100,
+      "reports": 115,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "darner",
+      "name": "Darner",
+      "status": "testing",
+      "score": 96.9,
+      "playable": true,
+      "reached": "playable",
+      "testers": 73,
+      "reports": 81,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "suspect",
+      "name": "Suspect",
+      "status": "testing",
+      "score": 96.9,
+      "playable": true,
+      "reached": "playable",
+      "testers": 125,
+      "reports": 144,
       "fps": null,
       "rt": "on",
       "repo": "DKSus17/Suspect",
@@ -92,55 +176,13 @@
         }
       ],
       "gh": {
-        "stars": 822,
-        "forks": 71,
-        "open_issues": 149,
+        "stars": 833,
+        "forks": 74,
+        "open_issues": 158,
         "pushed_at": "2026-12-31T20:35:54Z",
         "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
         "fork": false
       }
-    },
-    {
-      "id": "wingvin",
-      "name": "WingVIn",
-      "status": "testing",
-      "score": 97.2,
-      "playable": true,
-      "reached": "playable",
-      "testers": 28,
-      "reports": 29,
-      "fps": null,
-      "rt": "on",
-      "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
     },
     {
       "id": "vodka-continued",
@@ -149,55 +191,11 @@
       "score": 96.9,
       "playable": true,
       "reached": "playable",
-      "testers": 210,
-      "reports": 242,
+      "testers": 213,
+      "reports": 245,
       "fps": null,
       "rt": "on",
-      "repo": "codefloe.com/ClemEsBot1/vodka-continued",
-      "repo_url": "https://github.com/codefloe.com/ClemEsBot1/vodka-continued",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "error": "HTTP 404"
-      }
-    },
-    {
-      "id": "victory-bogdy",
-      "name": "victory-bogdy",
-      "status": "testing",
-      "score": 96.5,
-      "playable": true,
-      "reached": "playable",
-      "testers": 104,
-      "reports": 119,
-      "fps": null,
-      "rt": "on",
-      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
       "repo_url": null,
       "milestones": [
         {
