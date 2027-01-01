@@ -1,23 +1,23 @@
 {
-  "updated": "2027-01-01T05:22:20.665Z",
+  "updated": "2027-01-01T14:22:31.225Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1547,
-    "reports": 2444
+    "testers": 1513,
+    "reports": 2433
   },
-  "fetched_at": "2027-01-01T05:29:51.776697+00:00",
+  "fetched_at": "2027-01-01T14:32:06.354631+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 98.3,
+      "score": 98.6,
       "playable": true,
       "reached": "playable",
-      "testers": 277,
-      "reports": 316,
+      "testers": 276,
+      "reports": 314,
       "fps": null,
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
@@ -52,17 +52,108 @@
       "gh": null
     },
     {
-      "id": "victory-bogdy",
-      "name": "victory-bogdy",
+      "id": "suspect",
+      "name": "Suspect",
       "status": "testing",
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 100,
-      "reports": 115,
+      "testers": 127,
+      "reports": 147,
       "fps": null,
       "rt": "on",
-      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+      "repo": "DKSus17/Suspect",
+      "repo_url": "https://github.com/DKSus17/Suspect",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 849,
+        "forks": 75,
+        "open_issues": 168,
+        "pushed_at": "2026-12-31T20:35:54Z",
+        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
+        "fork": false
+      }
+    },
+    {
+      "id": "vodka-continued",
+      "name": "vodka-continued",
+      "status": "testing",
+      "score": 97.2,
+      "playable": true,
+      "reached": "playable",
+      "testers": 216,
+      "reports": 249,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
+      "repo_url": null,
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": null
+    },
+    {
+      "id": "wingvin",
+      "name": "WingVIn",
+      "status": "testing",
+      "score": 97.2,
+      "playable": true,
+      "reached": "playable",
+      "testers": 30,
+      "reports": 31,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
       "repo_url": null,
       "milestones": [
         {
@@ -101,101 +192,10 @@
       "playable": true,
       "reached": "playable",
       "testers": 73,
-      "reports": 81,
+      "reports": 82,
       "fps": null,
       "rt": "on",
       "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
-      "repo_url": null,
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": null
-    },
-    {
-      "id": "suspect",
-      "name": "Suspect",
-      "status": "testing",
-      "score": 96.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 125,
-      "reports": 144,
-      "fps": null,
-      "rt": "on",
-      "repo": "DKSus17/Suspect",
-      "repo_url": "https://github.com/DKSus17/Suspect",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 833,
-        "forks": 74,
-        "open_issues": 158,
-        "pushed_at": "2026-12-31T20:35:54Z",
-        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
-        "fork": false
-      }
-    },
-    {
-      "id": "vodka-continued",
-      "name": "vodka-continued",
-      "status": "testing",
-      "score": 96.9,
-      "playable": true,
-      "reached": "playable",
-      "testers": 213,
-      "reports": 245,
-      "fps": null,
-      "rt": "on",
-      "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
       "repo_url": null,
       "milestones": [
         {
