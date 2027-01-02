@@ -1,23 +1,23 @@
 {
-  "updated": "2027-01-01T21:22:19.116Z",
+  "updated": "2027-01-02T04:52:31.518Z",
   "source": "https://portwatch-vi.xyz/data/community.json",
   "reference": "an RTX 4070 / Ryzen 7 7700X-class PC at 1440p upscaled to 4K",
   "totals": {
-    "testers": 1443,
-    "reports": 2351
+    "testers": 1399,
+    "reports": 2285
   },
-  "fetched_at": "2027-01-01T21:35:41.843540+00:00",
+  "fetched_at": "2027-01-02T04:55:46.611449+00:00",
   "collector": "github-actions",
   "top5": [
     {
       "id": "pengvin",
       "name": "PengVIn",
       "status": "testing",
-      "score": 98.6,
+      "score": 98.3,
       "playable": true,
       "reached": "playable",
-      "testers": 247,
-      "reports": 275,
+      "testers": 225,
+      "reports": 251,
       "fps": null,
       "rt": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
@@ -52,63 +52,14 @@
       "gh": null
     },
     {
-      "id": "suspect",
-      "name": "Suspect",
-      "status": "testing",
-      "score": 97.6,
-      "playable": true,
-      "reached": "playable",
-      "testers": 128,
-      "reports": 147,
-      "fps": null,
-      "rt": "on",
-      "repo": "DKSus17/Suspect",
-      "repo_url": "https://github.com/DKSus17/Suspect",
-      "milestones": [
-        {
-          "key": "loads",
-          "label": "加载",
-          "done": true
-        },
-        {
-          "key": "boots",
-          "label": "启动",
-          "done": true
-        },
-        {
-          "key": "menu",
-          "label": "主菜单",
-          "done": true
-        },
-        {
-          "key": "world",
-          "label": "进世界",
-          "done": true
-        },
-        {
-          "key": "playable",
-          "label": "可游玩",
-          "done": true
-        }
-      ],
-      "gh": {
-        "stars": 866,
-        "forks": 79,
-        "open_issues": 182,
-        "pushed_at": "2027-01-01T16:13:53Z",
-        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
-        "fork": false
-      }
-    },
-    {
       "id": "wingvin",
       "name": "WingVIn",
       "status": "testing",
-      "score": 97.6,
+      "score": 97.9,
       "playable": true,
       "reached": "playable",
-      "testers": 30,
-      "reports": 31,
+      "testers": 31,
+      "reports": 32,
       "fps": null,
       "rt": "on",
       "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
@@ -149,8 +100,8 @@
       "score": 97.2,
       "playable": true,
       "reached": "playable",
-      "testers": 219,
-      "reports": 251,
+      "testers": 221,
+      "reports": 252,
       "fps": null,
       "rt": "on",
       "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
@@ -185,17 +136,66 @@
       "gh": null
     },
     {
-      "id": "darner",
-      "name": "Darner",
+      "id": "suspect",
+      "name": "Suspect",
       "status": "testing",
       "score": 96.9,
       "playable": true,
       "reached": "playable",
-      "testers": 74,
-      "reports": 82,
+      "testers": 131,
+      "reports": 149,
       "fps": null,
       "rt": "on",
-      "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
+      "repo": "DKSus17/Suspect",
+      "repo_url": "https://github.com/DKSus17/Suspect",
+      "milestones": [
+        {
+          "key": "loads",
+          "label": "加载",
+          "done": true
+        },
+        {
+          "key": "boots",
+          "label": "启动",
+          "done": true
+        },
+        {
+          "key": "menu",
+          "label": "主菜单",
+          "done": true
+        },
+        {
+          "key": "world",
+          "label": "进世界",
+          "done": true
+        },
+        {
+          "key": "playable",
+          "label": "可游玩",
+          "done": true
+        }
+      ],
+      "gh": {
+        "stars": 875,
+        "forks": 81,
+        "open_issues": 187,
+        "pushed_at": "2027-01-01T16:13:53Z",
+        "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
+        "fork": false
+      }
+    },
+    {
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
+      "status": "testing",
+      "score": 96.5,
+      "playable": true,
+      "reached": "playable",
+      "testers": 88,
+      "reports": 102,
+      "fps": null,
+      "rt": "on",
+      "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
       "repo_url": null,
       "milestones": [
         {
